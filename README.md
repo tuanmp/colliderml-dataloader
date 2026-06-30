@@ -9,7 +9,6 @@ Generic LightningDataModule base for the [ColliderML](https://huggingface.co/dat
 - **In-memory cache** — raw DataFrames cached per `event_id`, avoiding re-reads across epochs.
 - **Abstract base class** — single `_process_event` hook to override; everything else is handled.
 - **Lightning-native** — drop-in `LightningDataModule` with train/val/test/predict DataLoaders.
-- **Zero model dependencies** — no `torch-geometric`, no KNN, no RandLANet code. Pure data plumbing.
 
 ## Installation
 
