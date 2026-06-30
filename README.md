@@ -13,17 +13,47 @@ Generic LightningDataModule base for the [ColliderML](https://huggingface.co/dat
 
 ## Installation
 
+**Prerequisites**: Python ≥ 3.11 and a local copy of the ColliderML Parquet data (see [Data Setup](#data-setup)).
+
+### Install from Git (recommended — no clone needed)
+
 ```bash
-# From the repo directory:
+# With pip
+pip install git+https://github.com/tuanmp/colliderml-dataloader.git
+
+# With uv
+uv pip install git+https://github.com/tuanmp/colliderml-dataloader.git
+```
+
+### Declare as a dependency in pyproject.toml
+
+```toml
+[project]
+dependencies = [
+    "colliderml-dataloader @ git+https://github.com/tuanmp/colliderml-dataloader.git",
+]
+
+# Or with uv add:
+# uv add "colliderml-dataloader @ git+https://github.com/tuanmp/colliderml-dataloader.git"
+```
+
+### From a local clone
+
+```bash
+git clone https://github.com/tuanmp/colliderml-dataloader.git
+cd colliderml-dataloader
+
+# Editable install (for development)
+pip install -e .
+
+# With uv
 uv sync
 
-# Or as a dependency in another project:
+# As a path dependency in another project:
 # pyproject.toml
 [tool.uv.sources]
 colliderml-dataloader = { path = "../colliderml-dataloader" }
 ```
-
-**Prerequisites**: Python ≥ 3.11 and a local copy of the ColliderML Parquet data (see [Data Setup](#data-setup)).
 
 ## Quick Start
 
